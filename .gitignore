@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Exclude java folder as requested
+java/
+
+# Environments & IDEs
+.venv/
+env/
+venv/
+ENV/
+.vscode/
+.idea/
+
+# OS specific
+.DS_Store
+Thumbs.db
