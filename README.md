@@ -88,7 +88,3 @@ pip install opencv-python numpy
   - Verify camera permissions in Windows: `Settings > Privacy & Security > Camera`.
 
 ---
-
-## 📜 License
-
-This project is licensed under the [MIT License](LICENSE).

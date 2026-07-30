@@ -1,4 +1,5 @@
-import cv2  # type: ignore
+# pyrefly: ignore [missing-import]
+import cv2
 import numpy as np
 import time
 
@@ -27,7 +28,7 @@ print("Searching for webcam...")
 video = find_camera()
 
 if video is None:
-    print("\nERROR: No working webcam found.")
+   
     print("Please check:")
     print("  1. Webcam is physically connected to your PC")
     print("  2. Windows Settings > Privacy & Security > Camera — enable camera access")
@@ -83,7 +84,7 @@ try:
                 new_mask[labels == i] = 255
 
         mask = new_mask 
-
+#this project is created for learning purpose
         # Replace red area with background frame cleanly
         img = np.where(mask[:, :, None] == 255, background, img)
         img = np.ascontiguousarray(img, dtype=np.uint8)
@@ -105,7 +106,7 @@ try:
             print("Exiting...")
             break
 except KeyboardInterrupt:
-    print("\nProgram stopped by user (Ctrl+C).")
+    print("\n Program stopped by user (Ctrl+C).")
 finally:
     video.release()
     cv2.destroyAllWindows()
